@@ -55,9 +55,12 @@ document.addEventListener("DOMContentLoaded", function() {
         ctx.fillText(title, 650, 1260);
         ctx.fillText("Date", 1350, 1260)
 
-        ctx.font = '48px Montserrat';
+        ctx.font = '48px Arizonia';
 
         ctx.fillText(date, 1350, 1230);
+
+        ctx.font = '48px Montserrat';
+        
         ctx.fillText("Fire Nation Business Permit", 1000, 1070);
     }
 
